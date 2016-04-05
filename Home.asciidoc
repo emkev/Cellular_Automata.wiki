@@ -1,0 +1,3 @@
+Welcome to the Cellular_Automata wiki!
+Hey , Guys ! I am interested in cellular automata . So I begun from a one dimension CA program . Recently I am researching lambda rule CA .
+Speaking of the book <Hackers> (by Steven Levy) , I agree with the viewing of the book about Life-Game -- the cellular automata varying patterns look like a true life . So , enjoy the progress .
